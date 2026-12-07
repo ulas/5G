@@ -23,7 +23,7 @@ uclient-fetch --no-check-certificate -qO- https://raw.githubusercontent.com/ulas
 
 ### Kaldırma (GitHub Üzerinden)
 ```sh
-uclient-fetch --no-check-certificate -qO- [https://raw.githubusercontent.com/ulas/5G/main/install.sh | sh -s -- uninstall
+uclient-fetch --no-check-certificate -qO- https://raw.githubusercontent.com/ulas/5G/main/install.sh | sh -s -- uninstall
 ```
 
 ### Yardım ve Parametre Listesi
