@@ -15,4 +15,4 @@ OpenWrt tabanlı yönlendiricilerde (router) 5G modem veya WAN bağlantısının
 OpenWrt cihazınıza SSH ile bağlandıktan sonra aşağıdaki tek satırlık komutu çalıştırın:
 
 ```sh
-uclient-fetch --no-check-certificate -qO- https://raw.githubusercontent.com/ulas/5G/main/install.sh) | sh
+uclient-fetch --no-check-certificate -qO- https://raw.githubusercontent.com/ulas/5G/main/install.sh | sh
